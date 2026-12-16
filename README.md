@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,55:1C1C1C,100:FF6B2C&height=220&section=header&text=WELCOME%20TO%20MY%20VERSION&fontSize=54&fontColor=F5F5F5&fontAlignY=38&animation=fadeIn&desc=IT%20STUDENT%20%7C%20JAVA%20DEVELOPER%20%7C%20WEB%20%26%20NETWORKING&descAlignY=60&descSize=15" alt="WELCOME TO MY VERSION — IT student, Java developer, web and networking enthusiast" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,55:1C1C1C,100:FF6B2C&height=220&section=header&text=WELCOME%20TO%20MY%20VERSION&fontSize=54&fontColor=F5F5F5&fontAlignY=38&animation=fadeIn&desc=IT%20STUDENT%20%7C%20JAVA%20DEVELOPER%20%7C%20WEB%20%26%20NETWORKING&descAlignY=30&descSize=47" alt="cabdicasiis — IT student, Java developer, web and networking enthusiast" width="100%" />
 </p>
 
 <p align="center">
