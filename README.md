@@ -11,6 +11,10 @@
   <img src="https://img.shields.io/badge/Focus-Software%20%26%20Web-FF6B2C?style=for-the-badge" alt="Focus: software and web" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdiaziis95-blip&label=Profile%20Views&color=ff6b2c&style=for-the-badge" alt="Profile views" />
+</p>
+
 ## About Me
 
 Hi, I’m **Cabdicasiis Osman**, an IT student exploring software development, web technologies, and computer networking. I enjoy learning by building practical projects, strengthening my fundamentals, and improving a little with every iteration.
