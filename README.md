@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=FF7A32&center=true&vCenter=true&width=500&lines=Building+skills+one+project+at+a+time;Java+%7C+HTML+%7C+CSS;Curious+about+software%2C+the+web+%26+networks" alt="Animated typing: Building skills one project at a time; Java, HTML, CSS; curious about software, the web and networks" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=FF7A32&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Building+skills+one+project+at+a+time;Java+%7C+HTML+%7C+CSS;Curious+about+software%2C+the+web+%26+networks" alt="Animated typing: Building skills one project at a time; Java, HTML, CSS; curious about software, the web and networks" />
 </p>
 
 <p align="center">
