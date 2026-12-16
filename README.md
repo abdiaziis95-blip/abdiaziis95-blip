@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I am Cabdicasiis Cismaan Iid 👋
 
-<!--
-**abdiaziis95-blip/abdiaziis95-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Student | Java Developer | Web & Networking Enthusiast**
 
-Here are some ideas to get you started:
+I am an Information Technology student with a strong interest in software development, web technologies, and computer networking. I enjoy learning new technologies and building practical projects that improve my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+- **Programming:** Java
+- **Web Development:** HTML, CSS
+- **Networking:** Network fundamentals and troubleshooting
+- **Tools:** Git and GitHub
+
+## 🌱 Currently Learning
+
+- Java programming and object-oriented concepts
+- Responsive web development
+- Computer networking fundamentals
+- Version control and collaborative development
+
+## 🎯 Goals
+
+- Build useful software and web applications
+- Strengthen my development and networking skills
+- Contribute to open-source projects
+- Continue growing as an IT professional
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdiaziis95-blip&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdiaziis95-blip&layout=compact&theme=tokyonight)
+
+## 📫 Connect
+
+- GitHub: [@abdiaziis95-blip](https://github.com/abdiaziis95-blip)
+
+> Always learning, always improving. 🚀
