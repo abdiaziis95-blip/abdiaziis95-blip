@@ -13,7 +13,7 @@
 
 ## About Me
 
-I’m **Cabdicasiis**, an IT student exploring software development, web technologies, and computer networking. I enjoy learning by building practical projects, strengthening my fundamentals, and improving a little with every iteration.
+Hi, I’m **Cabdicasiis Osman**, an IT student exploring software development, web technologies, and computer networking. I enjoy learning by building practical projects, strengthening my fundamentals, and improving a little with every iteration.
 
 - **Developer identity:** IT student and aspiring software developer
 - **Currently working with:** Java, HTML, and CSS
