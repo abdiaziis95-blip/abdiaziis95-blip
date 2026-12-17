@@ -1,98 +1,115 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,55:1C1C1C,100:FF6B2C&height=220&section=header&text=WELCOME%20TO%20MY%20VERSION&fontSize=54&fontColor=F5F5F5&fontAlignY=38&animation=fadeIn&desc=IT%20STUDENT%20%7C%20JAVA%20DEVELOPER%20%7C%20WEB%20%26%20NETWORKING&descAlignY=30&descSize=47" alt="cabdicasiis — IT student, Java developer, web and networking enthusiast" width="100%" />
-</p>
+<!-- Premium GitHub Profile README -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=FF7A32&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Building+skills+one+project+at+a+time;Java+%7C+HTML+%7C+CSS;Curious+about+software%2C+the+web+%26+networks" alt="Animated typing: Building skills one project at a time; Java, HTML, CSS; curious about software, the web and networks" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/abdiaziis95-blip"><img src="https://img.shields.io/badge/GitHub-abdiaziis95--blip-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <img src="https://img.shields.io/badge/Focus-Software%20%26%20Web-FF6B2C?style=for-the-badge" alt="Focus: software and web" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:F97316&height=220&section=header&text=Cabdicasiis%20Osman&fontSize=52&fontColor=FAFAFA&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Enthusiast%20%7C%20Java%20%7C%20Web%20%7C%20AI%20Automation&descAlignY=59&descSize=20" width="100%" alt="Cabdicasiis Osman — Full-Stack Enthusiast, Java, Web and AI Automation" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdiaziis95-blip&label=Profile%20Views&color=ff6b2c&style=for-the-badge" alt="Profile views" />
-</p>
+<a href="https://github.com/abdiaziis95-blip">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=FB923C&center=true&vCenter=true&width=640&lines=Building+ideas+into+real+projects;Java+%7C+HTML+%7C+CSS+%7C+Git;Exploring+AI+and+automation;Learning+one+commit+at+a+time" alt="Building ideas into real projects; Java, HTML, CSS and Git; exploring AI and automation" />
+</a>
 
-## About Me
+[![GitHub](https://img.shields.io/badge/GitHub-abdiaziis95--blip-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdiaziis95-blip)
+[![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-EA580C?style=for-the-badge&logo=githubcopilot&logoColor=white)](#-what-i-do)
+[![Profile Views](https://komarev.com/ghpvc/?username=abdiaziis95-blip&label=PROFILE+VIEWS&color=EA580C&style=for-the-badge)](https://github.com/abdiaziis95-blip)
 
-Hi, I’m **Cabdicasiis Osman**, an IT student exploring software development, web technologies, and computer networking. I enjoy learning by building practical projects, strengthening my fundamentals, and improving a little with every iteration.
+</div>
 
-- **Developer identity:** IT student and aspiring software developer
-- **Currently working with:** Java, HTML, and CSS
-- **Interested in:** Programming, responsive web experiences, and networking fundamentals
-- **Approach:** Stay curious, build consistently, and keep learning
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-## Technical Skills & Tools
+I am **Cabdicasiis Osman**, an IT student focused on turning ideas into practical and polished digital experiences.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,html,css,git,github,vscode,linux&theme=dark" alt="Java, HTML, CSS, Git, GitHub, Visual Studio Code, and Linux" />
-</p>
+- 🎓 Studying IT and strengthening my software fundamentals
+- 💻 Building with **Java, HTML, CSS, Git and GitHub**
+- 🌐 Interested in responsive web products and computer networking
+- 🤖 Exploring **AI, automation and practical developer workflows**
+- 🎯 Goal: grow into a dependable full-stack developer
+- 📍 Somalia
 
-| Area | Toolkit |
-| --- | --- |
+> *“Horumar ka bilow, samee, wax ka barto, mar walba wanaaji.”*
+
+## 🔧 Tech Stack
+
+<div align="center">
+
+[![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.oracle.com/java/)
+[![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/docs/Web/CSS)
+[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/)
+[![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark)](https://code.visualstudio.com/)
+[![Linux](https://skillicons.dev/icons?i=linux&theme=dark)](https://www.linux.org/)
+
+</div>
+
+| Focus | Technologies |
+|:--|:--|
 | Programming | Java |
-| Web foundations | HTML, CSS |
-| Version control | Git, GitHub |
-| Development environment | Visual Studio Code, Linux |
-| Other interests | Networking fundamentals |
+| Frontend | HTML, CSS |
+| Developer tools | Git, GitHub, VS Code |
+| Systems | Linux, networking fundamentals |
+| Next goals | JavaScript, React, SQL, APIs |
 
-## Programming Languages
+## 🚀 Featured Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Java-Current%20focus-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java — current focus" />
-</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-**Web technologies:** HTML and CSS. These are listed separately from programming languages because they are markup and styling technologies.
+### [cabdicasiis](https://github.com/abdiaziis95-blip/cabdicasiis)
 
-## Featured Projects
+A personal web portfolio built with **HTML and CSS**.
 
-### MURAAD — E-commerce
+- Responsive page structure
+- Developer-focused presentation
+- Reusable visual sections
+- Clean beginner-friendly code
 
-A dedicated showcase for **MURAAD**, an e-commerce project. Add its public repository and verified project details here when available.
+**Stack:** `HTML` `CSS`
 
-### [cabdicasiis](https://github.com/abdiaziis95-blip/cabdicasiis) — HTML & CSS Portfolio
+</td>
+<td width="50%" valign="top">
 
-A web portfolio repository built with HTML and CSS, with a responsive layout and sections for an introduction, selected work, and FAQs. Explore the source in the repository.
+### [Abdi](https://github.com/abdiaziis95-blip/Abdi)
 
-## GitHub Statistics
+A public repository for **“Welcome to my story”**.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdiaziis95-blip&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF7A32&icon_color=FF7A32&text_color=D1D5DB" alt="GitHub statistics for abdiaziis95-blip" width="100%" />
-</p>
+- Personal project and storytelling
+- Public learning project
+- Ongoing improvements
 
-## GitHub Streak
+**Status:** `In progress`
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abdiaziis95-blip&hide_border=true&background=0D1117&ring=FF7A32&fire=FF7A32&currStreakLabel=FF7A32&sideLabels=D1D5DB&dates=8B949E" alt="GitHub contribution streak for abdiaziis95-blip" width="100%" />
-</p>
+</td>
+</tr>
+</table>
 
-## Contribution Graph
+## 📈 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdiaziis95-blip&bg_color=0D1117&color=D1D5DB&line=FF7A32&point=F5A623&area=true&hide_border=true" alt="GitHub contribution activity graph for abdiaziis95-blip" width="100%" />
-</p>
+<div align="center">
 
-## Most Used Languages
+<img src="https://github-readme-stats.vercel.app/api?username=abdiaziis95-blip&show_icons=true&hide_border=true&rank_icon=github&bg_color=09090B&title_color=FB923C&icon_color=FB923C&text_color=F4F4F5" width="49%" alt="GitHub statistics for abdiaziis95-blip" />
+<img src="https://streak-stats.demolab.com?user=abdiaziis95-blip&hide_border=true&background=09090B&ring=FB923C&fire=F97316&currStreakLabel=FB923C&sideLabels=D4D4D8&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=A1A1AA" width="49%" alt="GitHub contribution streak for abdiaziis95-blip" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdiaziis95-blip&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=FF7A32&text_color=D1D5DB" alt="Most used languages in public repositories for abdiaziis95-blip" width="100%" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdiaziis95-blip&layout=compact&langs_count=6&hide_border=true&bg_color=09090B&title_color=FB923C&text_color=D4D4D8" width="49%" alt="Top languages used by abdiaziis95-blip" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdiaziis95-blip&bg_color=09090B&color=D4D4D8&line=FB923C&point=F97316&area=true&hide_border=true" width="49%" alt="GitHub contribution graph for abdiaziis95-blip" />
 
-## Connect With Me
+</div>
 
-<p>
-  <a href="https://www.instagram.com/the__updi?cnvx=bXJiNXcwcWxobDN3"><img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://wa.me/252636610047?s=t"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://www.tiktok.com/@attt237?"><img src="https://img.shields.io/badge/TikTok-Follow-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://www.facebook.com/share/1DhWsetNHr/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-</p>
+## 🤝 Connect
 
-## Contact Me
+<div align="center">
 
-For a direct message, reach me on [WhatsApp](https://wa.me/252636610047?s=t). You can also connect through any of the social links above.
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/the__updi?cnvx=bXJiNXcwcWxobDN3)
+[![TikTok](https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@attt237)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1DhWsetNHr/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/252636610047)
 
----
+</div>
 
-<p align="center"><strong>Thanks for stopping by — keep learning, keep building, and make every project count.</strong></p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,50:18181B,100:09090B&height=120&section=footer" width="100%" alt="Footer wave" />
+
+**Keep learning · Keep building · Keep improving**
+
+</div>
